@@ -8,7 +8,7 @@
   * [main.c: mpmain()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L52)
   * [proc.c: scheduler()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L323)
   * [initcode.S](https://github.com/tyfkda/xv6-public/blob/master/initcode.S)
-  * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh"
+  * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh" (Loop forever)
   * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
 
 .
