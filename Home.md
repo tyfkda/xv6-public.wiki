@@ -1,14 +1,14 @@
 ### Boot process
 
-  * bootasm.S
-  * bootasm.c: bootmain()
-  * entry.S
-  * main.c: main()
-  * proc.c: userinit() -> Spawn "initcode" proc
-  * main.c: mpmain()
-  * proc.c: scheduler()
-  * initcode.S
-  * init.c: main() -> Exec "sh"
-  * sh.c: main()
+  * [bootasm.S](https://github.com/tyfkda/xv6-public/blob/master/bootasm.S)
+  * [bootmain.c: bootmain()](https://github.com/tyfkda/xv6-public/blob/master/bootmain.c#L18)
+  * [entry.S](https://github.com/tyfkda/xv6-public/blob/master/entry.S)
+  * [main.c: main()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L18)
+  * [proc.c: userinit()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L121) -> Spawn "initcode" proc
+  * [main.c: mpmain()](https://github.com/tyfkda/xv6-public/blob/master/main.c#L52)
+  * [proc.c: scheduler()](https://github.com/tyfkda/xv6-public/blob/master/proc.c#L323)
+  * [initcode.S](https://github.com/tyfkda/xv6-public/blob/master/initcode.S)
+  * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh"
+  * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
 
 .
