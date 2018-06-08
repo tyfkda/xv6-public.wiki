@@ -21,5 +21,6 @@
   * console.c: consolewrite()
   * console.c: consputc()
   * uart.c: uartputc()
+  * console.c: cgaputc()
 
 .
