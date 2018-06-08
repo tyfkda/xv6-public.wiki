@@ -11,4 +11,15 @@
   * [init.c: main()](https://github.com/tyfkda/xv6-public/blob/master/init.c#L11) -> Exec "sh" (Loop forever)
   * [sh.c: main()](https://github.com/tyfkda/xv6-public/blob/master/sh.c#L145) : Shell process
 
+
+### write to stdout
+
+  * sysfile.c: sys_write()
+  * file.c: filewrite()
+  * fs.c: writei()  => `return devsw[ip->major].write(ip, src, n);`
+    * console.c: consoleinit()  => `devsw[1].write = consolewrite`
+  * console.c: consolewrite()
+  * console.c: consputc()
+  * uart.c: uartputc()
+
 .
