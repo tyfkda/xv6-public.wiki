@@ -23,4 +23,12 @@
   * uart.c: uartputc()
   * console.c: cgaputc()
 
+
+### TODOs
+
+  * Support `>>` in shell
+    * Add file append mode
+  * Add mtime to file info
+    * RTC
+
 .
