@@ -31,5 +31,6 @@
   * Add mtime to file info
     * RTC
   * Analyze ELF execution sequence (How to allocate memory, etc.)
+  * Check pipe function
 
 .
