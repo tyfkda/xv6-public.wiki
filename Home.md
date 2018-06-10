@@ -57,11 +57,12 @@ Read:
 
 ### TODOs
 
+  * Sleep/wakeup mechanism
+  * Fork/exec mechanism
   * Support `>>` in shell
     * Add file append mode
   * Add mtime to file info
     * RTC
-  * Sleep/wakeup mechanism
   * Analyze ELF execution sequence (How to allocate memory, etc.)
   * POSIX
 
