@@ -14,6 +14,8 @@
 
 ### write to stdout
 
+Kernel:
+
   * sysfile.c: sys_write()
   * file.c: filewrite()
   * fs.c: writei()  => `return devsw[ip->major].write(ip, src, n);`
@@ -24,14 +26,43 @@
   * console.c: cgaputc()
 
 
+### Pipe
+
+Creation:
+
+  * User space:
+    * usys.S: pipe(int*)
+  * Kernel space:
+    * vectors.S: vector64 (T_SYSCALL=64)
+    * trapasm.S: alltraps
+    * trap.c: trap()
+    * syscall.c: syscall()
+    * sysfile.c: sys_pipe()
+    * pipe.c: pipealloc()
+      * filealloc x 2, 1 for read, 1 for write
+      * kalloc x 1, used to keep pipe struct.
+
+Write:
+
+  * sysfile.c: sys_write()
+  * file.c: filewrite()
+  * pipe.c: pipewrite()
+
+Read:
+
+  * sysfile.c: sys_read()
+  * file.c: fileread()
+  * pipe.c: piperead()
+
+
 ### TODOs
 
   * Support `>>` in shell
     * Add file append mode
   * Add mtime to file info
     * RTC
+  * Sleep/wakeup mechanism
   * Analyze ELF execution sequence (How to allocate memory, etc.)
-  * Check pipe function
   * POSIX
 
 .
