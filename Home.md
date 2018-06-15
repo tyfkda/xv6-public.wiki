@@ -64,6 +64,7 @@ Read:
   * Add mtime to file info
     * RTC
   * Analyze ELF execution sequence (How to allocate memory, etc.)
+  * Use .text, .rodata, .data, .bss sections
   * POSIX
 
 .
